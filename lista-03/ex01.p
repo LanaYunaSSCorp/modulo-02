@@ -1,0 +1,7 @@
+DEF VAR cTexto AS CHAR NO-UNDO.
+DEF VAR iNum AS INT NO-UNDO.
+
+UPDATE cTexto.
+UPDATE iNum.
+
+MESSAGE SUBSTRING(cTexto, iNum, 1).
