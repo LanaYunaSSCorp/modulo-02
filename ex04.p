@@ -1,0 +1,7 @@
+DEF VAR cFrase AS CHAR NO-UNDO.
+DEF VAR cMsg AS CHAR NO-UNDO.
+
+UPDATE cFrase.
+UPDATE cMsg.
+
+MESSAGE LOOKUP(cMsg, cFrase, " ").
